@@ -91,7 +91,7 @@
           ""
         ],
         [
-          "solder_mask_bridge|82569149|55906883|5e5c94ec-416b-4b85-a9e6-dec84ae14169|725b96d8-f69d-47b6-b962-ef074550a858",
+          "solder_mask_bridge|82929802|56056273|5e5c94ec-416b-4b85-a9e6-dec84ae14169|725b96d8-f69d-47b6-b962-ef074550a858",
           ""
         ],
         [
@@ -99,11 +99,11 @@
           ""
         ],
         [
-          "unconnected_items|112767446|59624510|F.Cu|4|a5c9dc1c-19c4-4300-8712-272af5804174|ff643eae-8d10-4e4d-8751-e175779e60d5",
+          "unconnected_items|112767446|59624510|F.Cu|4|a5c9dc1c-19c4-4300-8712-272af5804174|8e06bf2e-f0b5-44e1-8da8-027a029e0101",
           ""
         ],
         [
-          "unconnected_items|121407446|55444510|F.Cu|4|a070559c-d869-4230-9011-e3e98e6229d2|ff643eae-8d10-4e4d-8751-e175779e60d5",
+          "unconnected_items|121407446|55444510|F.Cu|4|a070559c-d869-4230-9011-e3e98e6229d2|8e06bf2e-f0b5-44e1-8da8-027a029e0101",
           ""
         ]
       ],
@@ -317,7 +317,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1.0.0"
+      "sch_revision": "1.0.1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -1043,7 +1043,7 @@
         "uuid": "20adca1d-43a1-4784-9682-8b7dd1c7d330"
       }
     ],
-    "used_designators": "D7",
+    "used_designators": "R31-33,R41-45,#PWR56,#PWR132,J15-16,D7",
     "variants": []
   },
   "sheets": [

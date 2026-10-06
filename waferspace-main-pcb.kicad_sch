@@ -7,7 +7,7 @@
 	(title_block
 		(title "wafer.space Main Board")
 		(date "2025-02-11")
-		(rev "1.0.0")
+		(rev "1.0.1")
 		(company "Psychogenic Technologies")
 		(comment 1 "(C) 2025 Pat Deegan")
 		(comment 2 "(C) 2026 Leo Moser")
@@ -7696,16 +7696,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 212.09) (xy 36.83 212.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "278bfb50-c16e-4879-9c74-46438a38b772")
-	)
-	(wire
-		(pts
 			(xy 43.18 50.8) (xy 45.72 50.8)
 		)
 		(stroke
@@ -7873,6 +7863,16 @@
 			(type default)
 		)
 		(uuid "30f2d6ab-3044-4b77-b840-2de997e0cd92")
+	)
+	(wire
+		(pts
+			(xy 359.41 161.29) (xy 363.22 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3126ed9e-0a85-46d1-ac28-d96c4f64e095")
 	)
 	(wire
 		(pts
@@ -9306,6 +9306,16 @@
 	)
 	(wire
 		(pts
+			(xy 26.67 212.09) (xy 36.83 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93da256d-dd99-4b17-8705-8bc2fdc82144")
+	)
+	(wire
+		(pts
 			(xy 160.02 175.26) (xy 162.56 175.26)
 		)
 		(stroke
@@ -9473,6 +9483,16 @@
 			(type default)
 		)
 		(uuid "a56943e7-6271-4327-92ec-7c8cc26330af")
+	)
+	(wire
+		(pts
+			(xy 19.05 212.09) (xy 24.13 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6279f34-d9bf-467a-83cf-cc7672f60d43")
 	)
 	(wire
 		(pts
@@ -10063,6 +10083,16 @@
 			(type default)
 		)
 		(uuid "c4427dd9-b4c8-41a5-a721-44e045ca9591")
+	)
+	(wire
+		(pts
+			(xy 359.41 158.75) (xy 363.22 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c509c666-0721-4a5c-a342-2776002d5821")
 	)
 	(wire
 		(pts
@@ -11305,12 +11335,12 @@
 		(uuid "7f3b0123-f7eb-4a93-9c9b-8a24bdc343f3")
 	)
 	(label "fpga_cs_n_pad"
-		(at 30.48 212.09 180)
+		(at 19.05 212.09 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "7f8e6401-7375-4abc-ad8e-dec85b4f7105")
 	)
@@ -13059,7 +13089,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 44.6786 46.744 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13103,7 +13133,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25752"
 			(at 43.18 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13114,7 +13144,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0710KL"
+		(property "MPN" ""
 			(at 43.18 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13125,7 +13155,7 @@
 				)
 			)
 		)
-		(property "Characteristics" "10k 0402"
+		(property "Characteristics" "12k 0402"
 			(at 43.18 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13136,7 +13166,7 @@
 				)
 			)
 		)
-		(property "MPN_ALT" "WR04X1002FTL"
+		(property "MPN_ALT" ""
 			(at 43.18 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -14541,7 +14571,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 43.4086 148.344 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14585,7 +14615,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25752"
 			(at 41.91 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -14596,7 +14626,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0710KL"
+		(property "MPN" ""
 			(at 41.91 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -14607,7 +14637,7 @@
 				)
 			)
 		)
-		(property "Characteristics" "10k 0402"
+		(property "Characteristics" "12k 0402"
 			(at 41.91 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -14618,7 +14648,7 @@
 				)
 			)
 		)
-		(property "MPN_ALT" "WR04X1002FTL"
+		(property "MPN_ALT" ""
 			(at 41.91 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -14672,154 +14702,6 @@
 			(project "waferspace-main-pcb"
 				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
 					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 240.03 208.28 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "17608ab7-5d15-437b-bee8-d58778a5a275")
-		(property "Reference" "R30"
-			(at 241.935 210.185 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "49.9"
-			(at 241.935 206.375 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 240.03 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 240.03 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 240.03 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0402FR-071K2L"
-			(at 240.03 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Characteristics" "49.9 0402"
-			(at 240.03 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25120"
-			(at 240.03 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" ""
-			(at 240.03 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 240.03 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DNC" ""
-			(at 240.03 208.28 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9e65ea20-deee-4ecc-8fa8-5496d52dc62b")
-		)
-		(pin "2"
-			(uuid "d0bc0f78-a16b-41c0-a231-a02945295ec9")
-		)
-		(instances
-			(project "waferspace-main-pcb"
-				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
-					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -14897,6 +14779,120 @@
 			(project "waferspace-main-pcb"
 				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
 					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 24.13 207.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "18f18ffc-ac29-4781-afdb-a6fe4d7427fc")
+		(property "Reference" "J16"
+			(at 29.464 209.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 29.6601 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 24.13 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 24.13 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" ""
+			(at 24.13 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 24.13 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DNC" ""
+			(at 24.13 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2219a2b7-e145-4d2f-a1dd-3678a07aea74")
+		)
+		(pin "2"
+			(uuid "98829d00-0b9b-49e5-852c-affe5e951851")
+		)
+		(instances
+			(project "waferspace-main-pcb"
+				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
+					(reference "J16")
 					(unit 1)
 				)
 			)
@@ -15140,154 +15136,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 240.03 213.36 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "21460f63-400d-4d7e-a8dc-97a87e498c0c")
-		(property "Reference" "R29"
-			(at 241.935 215.265 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "49.9"
-			(at 241.935 211.455 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 240.03 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 240.03 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 240.03 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0402FR-071K2L"
-			(at 240.03 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Characteristics" "49.9 0402"
-			(at 240.03 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25120"
-			(at 240.03 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" ""
-			(at 240.03 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 240.03 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DNC" ""
-			(at 240.03 213.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f2b08bad-ce3b-43cd-8399-9ef7df126866")
-		)
-		(pin "2"
-			(uuid "b1cf900c-c9f3-4d08-ad45-e6061af2eae6")
-		)
-		(instances
-			(project "waferspace-main-pcb"
-				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
-					(reference "R29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:LED_RAGB")
 		(at 287.02 213.36 0)
 		(unit 1)
@@ -15468,154 +15316,6 @@
 			(project "waferspace-main-pcb"
 				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
 					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 278.13 218.44 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "26dc82da-bc5f-4f71-a1bd-3132432be61e")
-		(property "Reference" "R26"
-			(at 280.035 220.345 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "120"
-			(at 280.035 216.535 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 278.13 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 278.13 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 278.13 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0402FR-07510RL"
-			(at 278.13 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Characteristics" "120R 0402"
-			(at 278.13 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25079"
-			(at 278.13 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" ""
-			(at 278.13 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 278.13 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DNC" ""
-			(at 278.13 218.44 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "44889450-1079-480a-84bb-fd102149fd6d")
-		)
-		(pin "2"
-			(uuid "6d2bfc69-621e-4389-b956-d553dd9cbda7")
-		)
-		(instances
-			(project "waferspace-main-pcb"
-				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
-					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -16353,7 +16053,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 36.83 206.248 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16397,7 +16097,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0710KL"
+		(property "MPN" ""
 			(at 36.83 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -16408,7 +16108,7 @@
 				)
 			)
 		)
-		(property "Characteristics" "10k 0402"
+		(property "Characteristics" "12k 0402"
 			(at 36.83 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -16419,7 +16119,7 @@
 				)
 			)
 		)
-		(property "MPN_ALT" "WR04X1002FTL"
+		(property "MPN_ALT" ""
 			(at 36.83 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -16452,7 +16152,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25752"
 			(at 36.83 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -17626,6 +17326,165 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 328.93 205.74 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3928d254-09bc-4a15-b5a8-8216150ac8fb")
+		(property "Reference" "R31"
+			(at 327.025 207.645 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.2K"
+			(at 330.835 207.645 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 328.93 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 328.93 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 328.93 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-071K2L"
+			(at 328.93 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Characteristics" "1.2k 0402"
+			(at 328.93 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN_ALT" "CR0402-JW-122GLF"
+			(at 328.93 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C138040"
+			(at 328.93 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" ""
+			(at 328.93 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 328.93 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DNC" ""
+			(at 328.93 205.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "973c8b0b-76b0-4f48-b61e-be9561a17baa")
+		)
+		(pin "2"
+			(uuid "a98fc239-39ce-4058-9fbe-1342468f5605")
+		)
+		(instances
+			(project "waferspace-main-pcb"
+				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 152.4 251.46 0)
 		(unit 1)
@@ -17727,7 +17586,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 26.8986 148.344 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17771,7 +17630,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25752"
 			(at 25.4 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -17782,7 +17641,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0710KL"
+		(property "MPN" ""
 			(at 25.4 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -17793,7 +17652,7 @@
 				)
 			)
 		)
-		(property "Characteristics" "10k 0402"
+		(property "Characteristics" "12k 0402"
 			(at 25.4 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -17804,7 +17663,7 @@
 				)
 			)
 		)
-		(property "MPN_ALT" "WR04X1002FTL"
+		(property "MPN_ALT" ""
 			(at 25.4 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -18117,7 +17976,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 71.12 203.708 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18161,7 +18020,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0710KL"
+		(property "MPN" ""
 			(at 71.12 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -18172,7 +18031,7 @@
 				)
 			)
 		)
-		(property "Characteristics" "10k 0402"
+		(property "Characteristics" "12k 0402"
 			(at 71.12 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -18183,7 +18042,7 @@
 				)
 			)
 		)
-		(property "MPN_ALT" "WR04X1002FTL"
+		(property "MPN_ALT" ""
 			(at 71.12 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -18216,7 +18075,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25752"
 			(at 71.12 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -18402,165 +18261,6 @@
 			(project "waferspace-main-pcb"
 				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
 					(reference "#PWR082")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 328.93 205.74 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "49da9eaf-aa27-48c8-b9d8-94a68d9fd322")
-		(property "Reference" "R17"
-			(at 327.025 207.645 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "510"
-			(at 330.835 207.645 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 328.93 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 328.93 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 328.93 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0402FR-07510RL"
-			(at 328.93 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Characteristics" "510R 0402"
-			(at 328.93 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN_ALT" "CR0402-FX-5100GLF"
-			(at 328.93 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25123"
-			(at 328.93 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" ""
-			(at 328.93 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 328.93 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DNC" ""
-			(at 328.93 205.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1d6fc469-1de3-4870-ab26-b1358f5fe2a6")
-		)
-		(pin "2"
-			(uuid "8cff69dc-d0af-4ac6-a0b4-9bf1e844da51")
-		)
-		(instances
-			(project "waferspace-main-pcb"
-				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
-					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -18910,6 +18610,120 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 368.3 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "4ef81241-6684-4c73-be45-d2b15b38e9e4")
+		(property "Reference" "J15"
+			(at 365.76 164.084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 368.3 164.2801 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 368.3 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 368.3 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" ""
+			(at 368.3 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 368.3 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DNC" ""
+			(at 368.3 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1828771c-87b1-41e8-9ad7-7dcc594c6b59")
+		)
+		(pin "2"
+			(uuid "379c170c-1869-46ce-b47e-278a089214f2")
+		)
+		(instances
+			(project "waferspace-main-pcb"
+				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
+					(reference "J15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 41.91 142.24 0)
 		(mirror y)
@@ -19011,7 +18825,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 72.6186 148.344 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19055,7 +18869,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25752"
 			(at 71.12 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -19066,7 +18880,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0710KL"
+		(property "MPN" ""
 			(at 71.12 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -19077,7 +18891,7 @@
 				)
 			)
 		)
-		(property "Characteristics" "10k 0402"
+		(property "Characteristics" "12k 0402"
 			(at 71.12 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -19088,7 +18902,7 @@
 				)
 			)
 		)
-		(property "MPN_ALT" "WR04X1002FTL"
+		(property "MPN_ALT" ""
 			(at 71.12 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -20026,154 +19840,6 @@
 			(project "waferspace-main-pcb"
 				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
 					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 278.13 208.28 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5d36dd46-10c0-4125-81fb-b8a448a6e4e0")
-		(property "Reference" "R27"
-			(at 280.035 210.185 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "49.9"
-			(at 280.035 206.375 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 278.13 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 278.13 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 278.13 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0402FR-071K2L"
-			(at 278.13 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Characteristics" "49.9 0402"
-			(at 278.13 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25120"
-			(at 278.13 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" ""
-			(at 278.13 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 278.13 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DNC" ""
-			(at 278.13 208.28 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "181f28a2-f6cf-47a0-abf1-fd8f51ae055a")
-		)
-		(pin "2"
-			(uuid "a0c29aef-3dcc-48f4-a0cb-1ecb0ecdcec3")
-		)
-		(instances
-			(project "waferspace-main-pcb"
-				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
-					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -23930,7 +23596,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 67.31 203.708 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23974,7 +23640,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0710KL"
+		(property "MPN" ""
 			(at 67.31 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -23985,7 +23651,7 @@
 				)
 			)
 		)
-		(property "Characteristics" "10k 0402"
+		(property "Characteristics" "12k 0402"
 			(at 67.31 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -23996,7 +23662,7 @@
 				)
 			)
 		)
-		(property "MPN_ALT" "WR04X1002FTL"
+		(property "MPN_ALT" ""
 			(at 67.31 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -24029,7 +23695,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25752"
 			(at 67.31 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -24255,6 +23921,165 @@
 			(project "waferspace-main-pcb"
 				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
 					(reference "J17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 321.31 205.74 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "869ff78b-831d-4b5c-9225-f3d415885a9c")
+		(property "Reference" "R32"
+			(at 319.405 207.645 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2K"
+			(at 323.215 207.645 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 321.31 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 321.31 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 321.31 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-071K2L"
+			(at 321.31 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Characteristics" "2.2k 0402"
+			(at 321.31 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN_ALT" "CR0402-JW-122GLF"
+			(at 321.31 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25879"
+			(at 321.31 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" ""
+			(at 321.31 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 321.31 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DNC" ""
+			(at 321.31 205.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7bed623f-d92b-45ce-a51f-3be0ccdd0e79")
+		)
+		(pin "2"
+			(uuid "bcc32b39-02b6-4649-9ba0-51048d07695e")
+		)
+		(instances
+			(project "waferspace-main-pcb"
+				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -25823,6 +25648,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 359.41 158.75 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9fa9da4e-7491-4c09-a4cd-40ba0ed6ae1a")
+		(property "Reference" "#PWR0132"
+			(at 363.22 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 354.584 158.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 359.41 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 359.41 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 359.41 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4e26a3cf-480d-482c-8b4d-ec97f35db91d")
+		)
+		(instances
+			(project "waferspace-main-pcb"
+				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
+					(reference "#PWR0132")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "psypassives:C_33p_0402_50V")
 		(at 157.48 78.74 0)
 		(unit 1)
@@ -27134,7 +27036,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 278.13 213.36 90)
+		(at 240.03 208.28 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -27143,9 +27045,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b41c386d-9658-4aaf-aacc-3d4771a051b1")
-		(property "Reference" "R25"
-			(at 280.035 215.265 90)
+		(uuid "b63cf8f2-8fed-450d-b1f4-4945ed616b7c")
+		(property "Reference" "R30"
+			(at 241.935 210.185 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27155,8 +27057,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "49.9"
-			(at 280.035 211.455 90)
+		(property "Value" "100"
+			(at 241.935 206.375 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27167,7 +27069,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 278.13 213.36 0)
+			(at 240.03 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27178,7 +27080,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 278.13 213.36 0)
+			(at 240.03 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27189,7 +27091,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 278.13 213.36 0)
+			(at 240.03 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27200,7 +27102,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-071K2L"
-			(at 278.13 213.36 0)
+			(at 240.03 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27210,8 +27112,8 @@
 				)
 			)
 		)
-		(property "Characteristics" "49.9 0402"
-			(at 278.13 213.36 0)
+		(property "Characteristics" "100 0402"
+			(at 240.03 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27221,8 +27123,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C25120"
-			(at 278.13 213.36 0)
+		(property "LCSC" "C25076"
+			(at 240.03 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27233,7 +27135,7 @@
 			)
 		)
 		(property "MANUFACTURER" ""
-			(at 278.13 213.36 0)
+			(at 240.03 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27244,7 +27146,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 278.13 213.36 0)
+			(at 240.03 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27255,7 +27157,7 @@
 			)
 		)
 		(property "DNC" ""
-			(at 278.13 213.36 90)
+			(at 240.03 208.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27266,15 +27168,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "2d033a06-8a16-4c28-a0d4-5f2cb221feb8")
+			(uuid "7f8bd227-e534-493a-929a-2476a1776487")
 		)
 		(pin "2"
-			(uuid "4cbff048-a7eb-454e-b4d7-a3125ba0e332")
+			(uuid "43ea7899-80c9-40ed-bea0-b8d39e77b225")
 		)
 		(instances
 			(project "waferspace-main-pcb"
 				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
-					(reference "R25")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -30288,6 +30190,154 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 278.13 213.36 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d416dac9-b9bb-4592-8f2a-a190cd2ca903")
+		(property "Reference" "R25"
+			(at 280.035 215.265 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100"
+			(at 280.035 211.455 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 278.13 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 278.13 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 278.13 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-071K2L"
+			(at 278.13 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Characteristics" "100 0402"
+			(at 278.13 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25076"
+			(at 278.13 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" ""
+			(at 278.13 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 278.13 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DNC" ""
+			(at 278.13 213.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "71a795f6-d580-42a4-95a6-67f88b7c7c45")
+		)
+		(pin "2"
+			(uuid "1538c1d4-f640-4a3f-b2a8-df6a08fcd1ab")
+		)
+		(instances
+			(project "waferspace-main-pcb"
+				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 384.81 149.86 270)
 		(unit 1)
@@ -31120,6 +31170,154 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 278.13 208.28 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dd33a762-5cf0-4237-9f08-f4a20e36ec57")
+		(property "Reference" "R27"
+			(at 280.035 210.185 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100"
+			(at 280.035 206.375 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 278.13 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 278.13 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 278.13 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-071K2L"
+			(at 278.13 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Characteristics" "100 0402"
+			(at 278.13 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25076"
+			(at 278.13 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" ""
+			(at 278.13 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 278.13 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DNC" ""
+			(at 278.13 208.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4e5768c0-fe1d-4f17-ad56-3cf192749e32")
+		)
+		(pin "2"
+			(uuid "74e0ce47-ad34-4c68-8e69-e8d0b5442877")
+		)
+		(instances
+			(project "waferspace-main-pcb"
+				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
+					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 359.41 116.84 270)
 		(unit 1)
@@ -31191,6 +31389,154 @@
 			(project "waferspace-main-pcb"
 				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
 					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 278.13 218.44 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "deb782eb-279f-4074-94b3-0d27b77bbe6b")
+		(property "Reference" "R26"
+			(at 280.035 220.345 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220"
+			(at 280.035 216.535 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 278.13 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 278.13 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 278.13 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-07510RL"
+			(at 278.13 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Characteristics" "220R 0402"
+			(at 278.13 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25091"
+			(at 278.13 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" ""
+			(at 278.13 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 278.13 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DNC" ""
+			(at 278.13 218.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f3131fc-812e-4ba2-bc2f-35b1d9cc4bf5")
+		)
+		(pin "2"
+			(uuid "3d55775a-5607-4d52-99f4-069fdf98da1e")
+		)
+		(instances
+			(project "waferspace-main-pcb"
+				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -31276,165 +31622,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 321.31 205.74 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e241c0a1-32fa-4ef4-9198-2078def69153")
-		(property "Reference" "R15"
-			(at 319.405 207.645 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1.2K"
-			(at 323.215 207.645 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 321.31 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 321.31 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 321.31 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0402FR-071K2L"
-			(at 321.31 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Characteristics" "1.2k 0402"
-			(at 321.31 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN_ALT" "CR0402-JW-122GLF"
-			(at 321.31 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C138040"
-			(at 321.31 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" ""
-			(at 321.31 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 321.31 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DNC" ""
-			(at 321.31 205.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b89eebc2-6deb-40ca-b0d5-75e11877b012")
-		)
-		(pin "2"
-			(uuid "9850618c-3cce-4903-a42d-18a91c379429")
-		)
-		(instances
-			(project "waferspace-main-pcb"
-				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
-					(reference "R15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 162.56 147.32 270)
 		(unit 1)
@@ -31513,6 +31700,302 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
+		(at 240.03 218.44 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e4199d41-5100-4692-93d5-18aa12280c1d")
+		(property "Reference" "R28"
+			(at 241.935 220.345 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220"
+			(at 241.935 216.535 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 240.03 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 240.03 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-07510RL"
+			(at 240.03 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Characteristics" "220R 0402"
+			(at 240.03 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25091"
+			(at 240.03 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" ""
+			(at 240.03 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 240.03 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DNC" ""
+			(at 240.03 218.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6908b8a1-391f-47e4-9ba2-00b1633bb6dd")
+		)
+		(pin "2"
+			(uuid "cc4e5761-882d-49cf-a4c1-b7db99dd92dd")
+		)
+		(instances
+			(project "waferspace-main-pcb"
+				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 240.03 213.36 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e593f448-7b00-42aa-bc66-879d06352ac4")
+		(property "Reference" "R29"
+			(at 241.935 215.265 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100"
+			(at 241.935 211.455 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 240.03 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 240.03 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-071K2L"
+			(at 240.03 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Characteristics" "100 0402"
+			(at 240.03 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25076"
+			(at 240.03 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" ""
+			(at 240.03 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 240.03 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DNC" ""
+			(at 240.03 213.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "27af9c6d-ae79-4b45-bd02-c8d5e3e7d3a5")
+		)
+		(pin "2"
+			(uuid "0047a370-634a-44e3-9fb7-945d69ff5ce7")
+		)
+		(instances
+			(project "waferspace-main-pcb"
+				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
 		(at 74.93 201.93 0)
 		(mirror y)
 		(unit 1)
@@ -31534,7 +32017,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 74.93 203.708 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31578,7 +32061,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0710KL"
+		(property "MPN" ""
 			(at 74.93 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -31589,7 +32072,7 @@
 				)
 			)
 		)
-		(property "Characteristics" "10k 0402"
+		(property "Characteristics" "12k 0402"
 			(at 74.93 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -31600,7 +32083,7 @@
 				)
 			)
 		)
-		(property "MPN_ALT" "WR04X1002FTL"
+		(property "MPN_ALT" ""
 			(at 74.93 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -31633,7 +32116,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25752"
 			(at 74.93 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -32821,6 +33304,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 359.41 161.29 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f51f377b-ddba-4430-ac2c-5732dba26ebf")
+		(property "Reference" "#PWR056"
+			(at 353.06 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 354.33 161.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 359.41 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 359.41 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 359.41 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aec3743e-2511-42ec-8b70-13d565052101")
+		)
+		(instances
+			(project "waferspace-main-pcb"
+				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
+					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 43.18 82.55 0)
 		(mirror y)
@@ -32844,7 +33404,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 44.6786 83.574 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32888,7 +33448,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25752"
 			(at 43.18 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -32899,7 +33459,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0710KL"
+		(property "MPN" ""
 			(at 43.18 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -32910,7 +33470,7 @@
 				)
 			)
 		)
-		(property "Characteristics" "10k 0402"
+		(property "Characteristics" "12k 0402"
 			(at 43.18 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -32921,7 +33481,7 @@
 				)
 			)
 		)
-		(property "MPN_ALT" "WR04X1002FTL"
+		(property "MPN_ALT" ""
 			(at 43.18 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -33080,7 +33640,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 33.02 206.248 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33124,7 +33684,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0710KL"
+		(property "MPN" ""
 			(at 33.02 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -33135,7 +33695,7 @@
 				)
 			)
 		)
-		(property "Characteristics" "10k 0402"
+		(property "Characteristics" "12k 0402"
 			(at 33.02 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -33146,7 +33706,7 @@
 				)
 			)
 		)
-		(property "MPN_ALT" "WR04X1002FTL"
+		(property "MPN_ALT" ""
 			(at 33.02 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -33179,7 +33739,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25752"
 			(at 33.02 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -33409,7 +33969,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 78.74 203.708 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33453,7 +34013,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0710KL"
+		(property "MPN" ""
 			(at 78.74 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -33464,7 +34024,7 @@
 				)
 			)
 		)
-		(property "Characteristics" "10k 0402"
+		(property "Characteristics" "12k 0402"
 			(at 78.74 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -33475,7 +34035,7 @@
 				)
 			)
 		)
-		(property "MPN_ALT" "WR04X1002FTL"
+		(property "MPN_ALT" ""
 			(at 78.74 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -33508,7 +34068,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25752"
 			(at 78.74 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -33617,154 +34177,6 @@
 			(project "waferspace-main-pcb"
 				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
 					(reference "#PWR072")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 240.03 218.44 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fa8d3fa0-6e3d-4455-bd7f-2c657e863516")
-		(property "Reference" "R28"
-			(at 241.935 220.345 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "120"
-			(at 241.935 216.535 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 240.03 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 240.03 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 240.03 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0402FR-07510RL"
-			(at 240.03 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Characteristics" "120R 0402"
-			(at 240.03 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25079"
-			(at 240.03 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" ""
-			(at 240.03 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 240.03 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DNC" ""
-			(at 240.03 218.44 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c0354788-938c-4a3d-a6ad-8c947c041ac0")
-		)
-		(pin "2"
-			(uuid "99221239-539f-4a4b-8247-d84fbde4dff4")
-		)
-		(instances
-			(project "waferspace-main-pcb"
-				(path "/20adca1d-43a1-4784-9682-8b7dd1c7d330"
-					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -34173,7 +34585,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 58.6486 148.344 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34217,7 +34629,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25752"
 			(at 57.15 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -34228,7 +34640,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0710KL"
+		(property "MPN" ""
 			(at 57.15 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -34239,7 +34651,7 @@
 				)
 			)
 		)
-		(property "Characteristics" "10k 0402"
+		(property "Characteristics" "12k 0402"
 			(at 57.15 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -34250,7 +34662,7 @@
 				)
 			)
 		)
-		(property "MPN_ALT" "WR04X1002FTL"
+		(property "MPN_ALT" ""
 			(at 57.15 147.32 0)
 			(hide yes)
 			(show_name no)
